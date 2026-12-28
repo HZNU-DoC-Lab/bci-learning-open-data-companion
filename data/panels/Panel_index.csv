@@ -1,0 +1,26 @@
+panel,kind,source,selection,script,preview,pdf,svg
+Fig1a,illustration,paper_figures/art/Fig1a.png,Motor imagery and cursor control,paper_figures/by_figure/Fig1.R,figures/Fig1.png,paper_figures/Figures/Fig1.pdf,paper_figures/Figures/Fig1.svg
+Fig1b,estimate,data/figures/sample.csv,Improved / Online success,paper_figures/by_figure/Fig1.R,figures/Fig1.png,paper_figures/Figures/Fig1.pdf,paper_figures/Figures/Fig1.svg
+Fig1c,estimate,data/figures/visits.csv,success by visit,paper_figures/by_figure/Fig1.R,figures/Fig1.png,paper_figures/Figures/Fig1.pdf,paper_figures/Figures/Fig1.svg
+Fig1d,estimate,data/figures/visits.csv,users by visit,paper_figures/by_figure/Fig1.R,figures/Fig1.png,paper_figures/Figures/Fig1.pdf,paper_figures/Figures/Fig1.svg
+Fig1e,estimate,data/figures/outcomes.csv,practice,paper_figures/by_figure/Fig1.R,figures/Fig1.png,paper_figures/Figures/Fig1.pdf,paper_figures/Figures/Fig1.svg
+Fig2a,estimate,data/figures/sample.csv,"Online success, Offline replay, Forecast cohort, Primary forecast",paper_figures/by_figure/Fig2.R,figures/Fig2.png,paper_figures/Figures/Fig2.pdf,paper_figures/Figures/Fig2.svg
+Fig2b,illustration,paper_figures/art/Fig2b.png,Calibration and replay,paper_figures/by_figure/Fig2.R,figures/Fig2.png,paper_figures/Figures/Fig2.pdf,paper_figures/Figures/Fig2.svg
+Fig2c,estimate,data/figures/outcomes.csv,replay,paper_figures/by_figure/Fig2.R,figures/Fig2.png,paper_figures/Figures/Fig2.pdf,paper_figures/Figures/Fig2.svg
+Fig2d,estimate,data/figures/outcomes.csv,advantage,paper_figures/by_figure/Fig2.R,figures/Fig2.png,paper_figures/Figures/Fig2.pdf,paper_figures/Figures/Fig2.svg
+Fig3a,estimate,data/figures/outcomes.csv,loss,paper_figures/by_figure/Fig3.R,figures/Fig3.png,paper_figures/Figures/Fig3.pdf,paper_figures/Figures/Fig3.svg
+Fig3b,estimate,data/figures/outcomes.csv,gain,paper_figures/by_figure/Fig3.R,figures/Fig3.png,paper_figures/Figures/Fig3.pdf,paper_figures/Figures/Fig3.svg
+Fig3c,estimate,data/figures/outcomes.csv,sensitivity,paper_figures/by_figure/Fig3.R,figures/Fig3.png,paper_figures/Figures/Fig3.pdf,paper_figures/Figures/Fig3.svg
+Fig3d,estimate,data/figures/outcomes.csv,controls,paper_figures/by_figure/Fig3.R,figures/Fig3.png,paper_figures/Figures/Fig3.pdf,paper_figures/Figures/Fig3.svg
+FigS1a,estimate,data/figures/diagnostics.csv,"coverage_original, coverage_corrected",paper_figures/by_figure/FigS1.R,figures/FigS1.png,paper_figures/Figures/FigS1.pdf,paper_figures/Figures/FigS1.svg
+FigS1b,estimate,data/figures/diagnostics.csv,"width_original, width_corrected",paper_figures/by_figure/FigS1.R,figures/FigS1.png,paper_figures/Figures/FigS1.pdf,paper_figures/Figures/FigS1.svg
+FigS1c,estimate,data/figures/resources.csv,updates,paper_figures/by_figure/FigS1.R,figures/FigS1.png,paper_figures/Figures/FigS1.pdf,paper_figures/Figures/FigS1.svg
+FigS1d,estimate,data/figures/resources.csv,labels,paper_figures/by_figure/FigS1.R,figures/FigS1.png,paper_figures/Figures/FigS1.pdf,paper_figures/Figures/FigS1.svg
+FigS2a,estimate,data/figures/policy.csv,"Matrix / Fixed, Performance trigger, Periodic",paper_figures/by_figure/FigS2.R,figures/FigS2.png,paper_figures/Figures/FigS2.pdf,paper_figures/Figures/FigS2.svg
+FigS2b,estimate,data/figures/policy.csv,"GRU / Fixed, Performance trigger, Periodic",paper_figures/by_figure/FigS2.R,figures/FigS2.png,paper_figures/Figures/FigS2.pdf,paper_figures/Figures/FigS2.svg
+FigS2c,estimate,data/figures/policy.csv,"Matrix / Drift trigger, Daily supervised",paper_figures/by_figure/FigS2.R,figures/FigS2.png,paper_figures/Figures/FigS2.pdf,paper_figures/Figures/FigS2.svg
+FigS2d,estimate,data/figures/policy.csv,"GRU / Drift trigger, Daily supervised",paper_figures/by_figure/FigS2.R,figures/FigS2.png,paper_figures/Figures/FigS2.pdf,paper_figures/Figures/FigS2.svg
+FigS2e,estimate,data/figures/policy.csv,Matrix / Unsupervised alignment,paper_figures/by_figure/FigS2.R,figures/FigS2.png,paper_figures/Figures/FigS2.pdf,paper_figures/Figures/FigS2.svg
+FigS2f,estimate,data/figures/policy.csv,GRU / Unsupervised alignment,paper_figures/by_figure/FigS2.R,figures/FigS2.png,paper_figures/Figures/FigS2.pdf,paper_figures/Figures/FigS2.svg
+FigS3a,estimate,data/figures/return.csv,"all_opening, train_opening, all_close, train_close",paper_figures/by_figure/FigS3.R,figures/FigS3.png,paper_figures/Figures/FigS3.pdf,paper_figures/Figures/FigS3.svg
+FigS3b,estimate,data/figures/return.csv,"all_slope, train_slope",paper_figures/by_figure/FigS3.R,figures/FigS3.png,paper_figures/Figures/FigS3.pdf,paper_figures/Figures/FigS3.svg

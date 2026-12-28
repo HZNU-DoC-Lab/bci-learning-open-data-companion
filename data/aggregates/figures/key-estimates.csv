@@ -1,0 +1,12 @@
+"metric","value"
+"visits",577
+"pairs",515
+"improved_percent",70.9677419354839
+"history_reduction_pct",10.6235412829356
+"direction_increase_pct",0.940491076772187
+"replay_vs_initial_pp",5.51004939083179
+"replay_vs_recent_pp",3.93703595723445
+"original_coverage_pct",85.7
+"corrected_coverage_pct",93.6
+"nonfinite_gru",8
+"training_slope_adjusted_p",0.0699650174912544

@@ -1,0 +1,60 @@
+{
+  "outputs": {
+    "figures": [
+      "build/figures/*.png"
+    ],
+    "statistics": [
+      "outputs/policies.csv"
+    ]
+  },
+  "verify": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "verify.py"
+      ]
+    }
+  ],
+  "statistics": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "bci_learning",
+        "summary"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "examples/check_replay.py"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "replay_bci.py"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "check_visits.py"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "plot.py"
+      ]
+    }
+  ]
+}

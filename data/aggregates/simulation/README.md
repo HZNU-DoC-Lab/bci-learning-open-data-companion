@@ -1,0 +1,5 @@
+# Simulation summaries
+
+These six [CC BY 4.0](../../LICENSE.md) tables contain author-generated matrix and GRU simulation aggregates. No EEG or participant records enter these tables. The trajectories files report policy means by regime and dimension. The paired files report endpoint differences. The effects files report net reward contrasts, costs, strata, seed exclusions and bootstrap settings.
+
+From the repository root run `python run.py statistics`. The [calculation](../../../scripts/replay_bci.py) averages the two dimensions across eight held regimes for each resource measure. It checks 120 paired differences by subtraction. At unit cost without ablation, ten of twelve policy contrasts can be averaged over equal-sized regimes. For the GRU periodic and daily supervised comparisons, exclusions differ by regime. We compare their pooled estimates and all twelve intervals against [the plotting table](../figures/policy.csv). Repeating the seed bootstrap requires the original seed-level outputs. See `outputs/policies.csv` in the printed run directory.

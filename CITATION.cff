@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  Cite this software by its version or commit and cite the manuscript you
+  consulted. For the recordings, cite the data paper (10.1038/s41597-021-00883-1)
+  and dataset (10.6084/m9.figshare.13123148.v1). The MIT licence applies only
+  to original code.
+title: "BCI Learning Open Data"
+type: software
+authors:
+  - name: "HZNU-DoC-Lab"
+version: "0.1.0"
+date-released: 2026-12-27
+license: MIT
+keywords:
+  - motor imagery
+  - brain-computer interfaces
+  - adaptive learning
+  - EEG
+repository-code: "https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion"
+url: "https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/tree/v0.1.0"

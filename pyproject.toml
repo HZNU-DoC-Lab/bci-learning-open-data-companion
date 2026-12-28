@@ -1,0 +1,9 @@
+[project]
+name = "bci-learning-open-data-companion"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "BCI Learning Open Data"
+authors = [{name = "HZNU-DoC-Lab"}]
+
+[tool.setuptools.packages.find]
+where = ["src"]

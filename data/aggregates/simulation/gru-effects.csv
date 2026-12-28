@@ -1,0 +1,559 @@
+cost_multiplier,stratum_kind,stratum,comparator,ablation,mean_delta_net_reward_per_episode,ci95_low,ci95_high,seed_clusters,paired_units,planned_seed_clusters,planned_paired_units,excluded_seed_clusters,missing_paired_units,excluded_incomplete_cluster_pairs,interpretation,bootstrap_draws,bootstrap_seed,role
+0.5,role,corner_control,fixed,none,41.514710568541076,-38.632113313685814,128.19986214546304,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,discovery,fixed,none,259.91836713525254,168.03543900841532,352.27076380576517,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,role,held_regime,fixed,none,15.24991295277527,-94.34353599718342,130.50726707941237,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS00,fixed,none,12.305326835908973,7.886134414739533,17.358959347416597,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS01,fixed,none,939.4833663011597,421.44862552997233,1492.4505845668411,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS02,fixed,none,230.49958932452563,131.52943316779542,325.88361589073514,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS03,fixed,none,859.0544266990387,-32.93842922038216,1784.3481281993165,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS04,fixed,none,493.9361231816926,-11.68950999769136,1001.7886243570957,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS05,fixed,none,-123.5681599567189,-282.63834279064645,5.0406411659952015,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS06,fixed,none,727.835588483345,161.99345149706213,1325.5049981151562,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS07,fixed,none,-73.1434564076991,-178.02283850042792,40.83957238034397,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS08,fixed,none,97.49949014055632,-101.29450952212424,293.82946988717674,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS09,fixed,none,10.686543128314055,7.2493692382729655,14.150020905189649,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS10,fixed,none,276.3034850962865,113.42571980408587,463.9550504939604,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS11,fixed,none,-5.122568603290138,-213.316074709486,226.05982499528346,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS12,fixed,none,-308.05928589062313,-591.4328604290971,-46.462822464407616,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS13,fixed,none,-47.37239490892541,-207.4726730103798,109.97302103615753,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS14,fixed,none,208.5940730000246,-64.3598091623241,482.8586457657863,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS15,fixed,none,846.6714595643297,193.27367114101963,1545.8243516361497,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS16,fixed,none,11.394794428402527,-140.4200812934167,165.77822313088026,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS17,fixed,none,-133.25902134594887,-306.9626372648254,29.38462985131556,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS18,fixed,none,175.08789029355975,-35.51019013149126,433.9933725474848,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS19,fixed,none,-113.33254324216249,-899.9027873297885,673.8399732182085,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS20,fixed,none,35.972853040507566,-12.228598412322967,99.35634503752289,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS21,fixed,none,31.969608892240604,-72.01053863426512,132.19161886392405,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS22,fixed,none,0.8804754588352731,-155.05369535282648,152.67983139980115,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS23,fixed,none,113.28524609676785,-124.18915107057907,359.03812690227454,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,both,fixed,none,55.64302248704151,-148.54695529087965,277.6342642393294,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,drift_only,fixed,none,29.138525431267666,1.7581516812309559,55.51271276635899,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,learning_only,fixed,none,74.58943051141277,-204.03507400248768,359.9444075475365,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,neither,fixed,none,6.687863844441308,5.308027495363597,8.349701326295886,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,corner_control,performance_triggered,none,39.69977177100794,-39.37762354720841,124.4801183518428,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,discovery,performance_triggered,none,261.63608313934355,168.66557679942227,352.5490219925166,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,role,held_regime,performance_triggered,none,15.030206656353158,-92.93656753341291,130.12287788436225,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS00,performance_triggered,none,10.003338033215204,5.6155422785850515,15.137487377900241,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS01,performance_triggered,none,905.5108331718849,388.10732225155624,1470.0866932376266,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS02,performance_triggered,none,234.5365707183788,139.28928140624427,327.7263663724258,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS03,performance_triggered,none,878.6827516346189,48.189455029158744,1736.1108325953223,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS04,performance_triggered,none,422.78089688203414,-112.55539131669559,948.3553664243557,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS05,performance_triggered,none,-123.5681599567189,-282.63834279064645,5.0406411659952015,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS06,performance_triggered,none,769.9067352003872,219.05601075273853,1349.9102115455491,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS07,performance_triggered,none,-44.720539583875755,-152.96552437230227,68.58816611695589,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS08,performance_triggered,none,97.49949014055632,-101.29450952212424,293.82946988717674,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS09,performance_triggered,none,8.053356223054474,4.119928122557644,11.840829006342787,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS10,performance_triggered,none,276.3034850962865,113.42571980408587,463.9550504939604,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS11,performance_triggered,none,-5.122568603290138,-213.316074709486,226.05982499528346,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS12,performance_triggered,none,-308.05928589062313,-591.4328604290971,-46.462822464407616,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS13,performance_triggered,none,-47.37239490892541,-207.4726730103798,109.97302103615753,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS14,performance_triggered,none,208.5940730000246,-64.3598091623241,482.8586457657863,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS15,performance_triggered,none,874.5258148828191,228.6967382414846,1558.6105921917583,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS16,performance_triggered,none,11.394794428402527,-140.4200812934167,165.77822313088026,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS17,performance_triggered,none,-133.25902134594887,-306.9626372648254,29.38462985131556,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS18,performance_triggered,none,175.08789029355975,-35.51019013149126,433.9933725474848,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS19,performance_triggered,none,-94.94078319788451,-888.0076561745324,706.823858619662,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS20,performance_triggered,none,43.19295325382374,-6.779210211796609,107.66827490611114,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS21,performance_triggered,none,4.600098263269233,-93.04654845748915,103.53801383409441,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS22,performance_triggered,none,0.8804754588352731,-155.05369535282648,152.67983139980115,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS23,performance_triggered,none,113.28524609676785,-124.18915107057907,359.03812690227454,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,both,performance_triggered,none,55.64302248704151,-148.54695529087965,277.6342642393294,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,drift_only,performance_triggered,none,22.103733304739407,-10.330794551186896,51.85187015074271,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,learning_only,performance_triggered,none,74.58943051141277,-204.03507400248768,359.9444075475365,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,neither,performance_triggered,none,6.4629007808380505,5.033708181921851,8.145107242173573,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,corner_control,periodic,none,-338.7696607001018,-478.8626781537642,-157.22199986764684,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,discovery,periodic,none,-1200.1443473390152,-1339.153443597544,-1063.0075543789346,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,role,held_regime,periodic,none,-1047.5612913553684,-1222.8778408148794,-865.1060906677993,29,464,30,480,[2],1,15,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS00,periodic,none,-6.719529417982132,-9.507777386907666,-4.519751815158461,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS01,periodic,none,-2351.9286441180684,-3125.356540028354,-1588.792658291607,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS02,periodic,none,-33.21707382217196,-130.42374507332602,57.57262058147844,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS03,periodic,none,-3515.2777474236077,-4428.293816504023,-2570.26018679749,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS04,periodic,none,-2462.0640814808803,-3038.5498841191306,-1881.3300200972708,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS05,periodic,none,-516.9143991950934,-849.8983301109441,-174.56581511720728,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS06,periodic,none,-2187.992748843982,-2860.823441018813,-1494.4232642797235,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS07,periodic,none,198.83455402814604,29.73755026710546,385.86201659055143,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS08,periodic,none,-1589.2609156305018,-1908.7059262934408,-1281.6438543033155,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS09,periodic,none,-9.380381070521524,-12.051369947591217,-6.843443447686688,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS10,periodic,none,-995.3358242731888,-1294.418610798673,-679.8400189162405,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS11,periodic,none,-458.93293041878457,-778.3942555385393,-121.05502916521596,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS12,periodic,none,-1034.474619375307,-1449.1652731045574,-612.5242325621521,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS13,periodic,none,-1220.724488310071,-1661.944960678975,-798.8075055503242,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS14,periodic,none,-748.474105266245,-1145.9268617648117,-332.86051331684735,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS15,periodic,none,-2141.9193179631466,-3046.274323979865,-1276.365958614171,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS16,periodic,none,-1370.1482726205825,-1756.047180649419,-997.6576018158215,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS17,periodic,none,-1772.1187251229217,-2084.330708887881,-1449.1672301326441,29,58,30,60,[2],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS18,periodic,none,-1840.7665728017657,-2194.834921706326,-1472.015748222785,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS19,periodic,none,-987.5461390741024,-1676.3147047772065,-315.49497016577067,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS20,periodic,none,43.620465933736504,-3.7238531591852913,95.97783547865556,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS21,periodic,none,303.3452564017705,119.4257475141354,480.1533327070137,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS22,periodic,none,-1382.784508509626,-1735.4366010564045,-1030.0965481872815,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS23,periodic,none,-1347.3981702564236,-1773.6417963428976,-942.6317093127021,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,both,periodic,none,-847.330154951124,-1265.4637180071559,-390.80376136654957,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,drift_only,periodic,none,73.19394643055917,26.62725038500029,127.13511086618044,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,learning_only,periodic,none,-581.6402728935439,-939.0493974092697,-172.07528486722754,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,neither,periodic,none,0.697838613701394,0.49974462311373724,0.9234332197369025,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,corner_control,supervised_daily,none,-2646.098719630138,-2813.8268548975766,-2455.345731306458,29,232,30,240,[5],1,7,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,role,discovery,supervised_daily,none,-4274.104009486547,-4429.463920192806,-4133.020266846768,28,896,30,960,"[1, 7]",2,62,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,role,held_regime,supervised_daily,none,-4170.697251594407,-4318.405447202823,-4021.9584888576564,29,464,30,480,[0],1,15,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS00,supervised_daily,none,-7.292653225676107,-10.216445853728683,-5.0083807129285,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS01,supervised_daily,none,-7257.675757959241,-7927.54519130504,-6584.519672238578,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS02,supervised_daily,none,-396.8100561163295,-523.6650334389927,-274.96201984014317,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS03,supervised_daily,none,-8706.38638939573,-9599.793199443173,-7792.221613229376,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS04,supervised_daily,none,-6224.333951499361,-6890.164767856261,-5609.9523134816645,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS05,supervised_daily,none,-3489.067685452475,-3945.1396163105587,-3064.975363483397,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS06,supervised_daily,none,-5245.357588299898,-6015.9010684157865,-4498.281962525094,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS07,supervised_daily,none,-274.2046939912686,-421.0657615446305,-150.77130839804357,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS08,supervised_daily,none,-6057.674659586235,-6268.442497217467,-5819.807100667265,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS09,supervised_daily,none,-10.6560101520757,-13.172686477174492,-8.194601912472567,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS10,supervised_daily,none,-4579.520215052426,-4912.125322248059,-4237.194794237777,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS11,supervised_daily,none,-3612.949321745065,-4111.676237959622,-3132.829120706385,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS12,supervised_daily,none,-4901.408030478624,-5411.12044018571,-4377.053938101809,29,58,30,60,[1],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS13,supervised_daily,none,-6482.8204773141315,-6916.559713742364,-6082.59260661969,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS14,supervised_daily,none,-4762.830592965112,-5269.645454773073,-4271.37572374125,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS15,supervised_daily,none,-6681.952414959011,-7504.363787083422,-5843.386444615796,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS16,supervised_daily,none,-4793.575149473172,-5118.563786875283,-4436.158899270142,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS17,supervised_daily,none,-6264.784518423356,-6611.231288276076,-5925.24756709738,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS18,supervised_daily,none,-5941.809907298574,-6397.589315939215,-5443.005196068768,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS19,supervised_daily,none,-5633.324070121263,-6193.483146936205,-5027.665702963029,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS20,supervised_daily,none,-33.8869820130826,-90.41927997376574,10.677908506748446,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS21,supervised_daily,none,-269.98034073102144,-422.8144527782903,-135.3380436921941,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS22,supervised_daily,none,-4518.600529403625,-4789.988814590075,-4280.634065263469,29,58,30,60,[0],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS23,supervised_daily,none,-5939.0301096230205,-6359.601966205476,-5513.001300305579,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,both,supervised_daily,none,-4896.07407800029,-5279.43696649594,-4496.367762940384,29,58,30,60,[5],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,drift_only,supervised_daily,none,15.007167322956915,-20.90390146268692,52.713782207797635,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,learning_only,supervised_daily,none,-5738.130596087481,-6195.976585502283,-5262.278599891774,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,neither,supervised_daily,none,-0.13901071192063677,-0.26237138382778735,-0.024401483541719938,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,corner_control,unsigned_drift_triggered,none,-146.81092705168,-331.1528951394028,63.00232176735519,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,discovery,unsigned_drift_triggered,none,-575.447766779569,-720.355823575813,-430.7805934795613,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,role,held_regime,unsigned_drift_triggered,none,-507.8530175413213,-625.0458897904423,-393.9577322424679,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS00,unsigned_drift_triggered,none,0.26422488650485126,-0.9441221433527205,1.1586570707437798,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS01,unsigned_drift_triggered,none,-594.0956183407511,-1317.8628667981015,129.47288507789187,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS02,unsigned_drift_triggered,none,-202.75186378344196,-318.3814195151544,-90.50245709629243,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS03,unsigned_drift_triggered,none,-1247.2386163547603,-2314.1578639350446,-169.97312667582764,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS04,unsigned_drift_triggered,none,-1880.8055867784926,-2504.1292032957767,-1239.5981199038827,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS05,unsigned_drift_triggered,none,-428.281393811068,-796.7232272565406,-52.0860917127264,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS06,unsigned_drift_triggered,none,-1606.3830503600334,-2421.0673210855125,-811.7206859064149,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS07,unsigned_drift_triggered,none,520.88655125139,332.29328985433733,740.7260405543338,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS08,unsigned_drift_triggered,none,-640.2264882460508,-1034.9732397710825,-293.3939236161225,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS09,unsigned_drift_triggered,none,-0.9200812645703811,-1.7708363844783714,-0.19650790468074855,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS10,unsigned_drift_triggered,none,-330.07798892245506,-647.9987513239123,-4.207395707065224,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS11,unsigned_drift_triggered,none,-835.1690213597375,-1255.725802632621,-412.8407141820029,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS12,unsigned_drift_triggered,none,-830.3389144327615,-1219.4900613192874,-468.5850258258012,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS13,unsigned_drift_triggered,none,-681.8732532752098,-1043.8883303903365,-290.483362266507,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS14,unsigned_drift_triggered,none,-461.5143194592137,-935.9419246361049,10.34390898849305,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS15,unsigned_drift_triggered,none,-421.42727917500287,-1274.648526845396,527.9836966575758,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS16,unsigned_drift_triggered,none,-832.9556776102706,-1099.8285086998537,-568.9720745045986,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS17,unsigned_drift_triggered,none,-837.6723885328286,-1116.0959579850305,-568.7426155042423,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS18,unsigned_drift_triggered,none,-528.5034135562414,-980.7849699769117,-73.59535369182966,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS19,unsigned_drift_triggered,none,-752.3727232373642,-1411.6871361249125,-72.45167836748722,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS20,unsigned_drift_triggered,none,31.979295879373005,-1.3425795194314607,67.68702836904704,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS21,unsigned_drift_triggered,none,370.76294922630007,204.17647331440168,554.7322822506572,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS22,unsigned_drift_triggered,none,-776.9901982806289,-1098.0036805096936,-445.337488831611,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS23,unsigned_drift_triggered,none,-737.0719842189133,-1124.5258009843496,-369.0547122956184,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,both,unsigned_drift_triggered,none,-445.06168095227207,-947.5480204639592,77.70142938534772,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,drift_only,unsigned_drift_triggered,none,18.709591816168448,0.5695279454301888,37.61062149309963,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,learning_only,unsigned_drift_triggered,none,-160.17309794926516,-677.2694289242439,387.30915899312316,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,neither,unsigned_drift_triggered,none,-0.7185211213509982,-0.8455067279302176,-0.584489443138128,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,corner_control,unsupervised_alignment,none,4223.043844442457,3894.0619648154325,4578.769411482669,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,role,discovery,unsupervised_alignment,none,2503.846504291395,2289.860702401919,2720.846654868316,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,role,held_regime,unsupervised_alignment,none,2035.8434659228635,1855.5507610967657,2236.002394376531,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS00,unsupervised_alignment,none,7949.649234886026,7238.4457863504,8616.248666425474,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS01,unsupervised_alignment,none,1798.363656815407,1020.9239165201958,2595.067618328933,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS02,unsupervised_alignment,none,6676.237261843527,6261.051704849255,7096.285017620173,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS03,unsupervised_alignment,none,2727.3092126462143,1894.129666310793,3595.7670112698356,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS04,unsupervised_alignment,none,1165.9331060584343,518.9675909601407,1765.1271083480897,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS05,unsupervised_alignment,none,214.57811412435083,-113.85308667874705,528.1284281523745,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+0.5,regime,LHS06,unsupervised_alignment,none,1747.307939187462,1148.7985990668008,2386.115470717114,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS07,unsupervised_alignment,none,6989.820087402526,6565.366695697604,7424.0178348717145,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS08,unsupervised_alignment,none,-37.26738243593026,-246.90758983347752,171.69024705400633,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS09,unsupervised_alignment,none,8723.3479965304,8005.829150104356,9392.955825771383,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS10,unsupervised_alignment,none,233.24652956326764,-58.28787576851322,558.9740438512802,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS11,unsupervised_alignment,none,-140.77768167410883,-455.91141996305464,184.75753993822127,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS12,unsupervised_alignment,none,-420.79824099664097,-829.9497015510137,3.7311201001558296,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS13,unsupervised_alignment,none,71.64916232591513,-235.0045238310458,368.23378374155766,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS14,unsupervised_alignment,none,-182.78209476114645,-584.6867461319086,230.38699200502134,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS15,unsupervised_alignment,none,2227.8462077490444,1484.4824202811617,3026.0959410162127,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS16,unsupervised_alignment,none,-54.85242708481611,-323.5154481256895,185.67428140264317,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS17,unsupervised_alignment,none,-361.6473684333861,-594.210422830418,-139.48916454394455,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS18,unsupervised_alignment,none,173.35087889658215,-145.54969445958457,537.8143667219814,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS19,unsupervised_alignment,none,1346.0149224619893,746.4434005999442,1989.9092009554377,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS20,unsupervised_alignment,none,8335.793484663729,7654.058778987072,9016.148609113887,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS21,unsupervised_alignment,none,6941.577314100674,6407.948978373352,7470.999449045656,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS22,unsupervised_alignment,none,-87.25984608520791,-303.0285776796763,133.76997466154302,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,LHS23,unsupervised_alignment,none,-6.229231136653736,-327.57669159543707,293.35922544454223,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,both,unsupervised_alignment,none,-13.28145327895475,-325.7776713525728,329.35750451814005,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,drift_only,unsupervised_alignment,none,8511.423289496377,7899.230074491836,9119.60650205941,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,learning_only,unsupervised_alignment,none,-152.2003637440313,-610.3572744768043,313.50602211318323,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+0.5,regime,neither,unsupervised_alignment,none,8546.233905296436,7796.2622696359795,9268.259188673614,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,corner_control,fixed,none,41.51449938798551,-38.63232564181082,128.1996508937269,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,discovery,fixed,none,259.91816975737896,168.0352407711667,352.2705651078486,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,role,held_regime,fixed,none,15.249718786108618,-94.34373196332925,130.50707324260682,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS00,fixed,none,12.305081835908972,7.8858909911284245,17.358712659916595,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS01,fixed,none,939.4831701900488,421.4484267660834,1492.4503825182298,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS02,fixed,none,230.49936682452562,131.52920988307318,325.88339283517945,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS03,fixed,none,859.054221699039,-32.938628449548865,1784.3479198868167,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS04,fixed,none,493.93593512613705,-11.68969481713579,1001.7884332737624,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS05,fixed,none,-123.5683349567189,-282.63852141133606,5.040466704788303,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS06,fixed,none,727.8353970944557,161.9932611012287,1325.5048061776563,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS07,fixed,none,-73.14367196325465,-178.02305301431684,40.83936104701063,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS08,fixed,none,97.49930791833407,-101.29469400129092,293.82928939412125,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS09,fixed,none,10.68629590609183,7.249122286884078,14.14977312741187,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS10,fixed,none,276.30330398517543,113.4255379499192,463.95486908423817,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS11,fixed,none,-5.122745269956795,-213.3162507511527,226.05964509250563,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS12,fixed,none,-308.05946533506744,-591.4330425471526,-46.46300108940762,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS13,fixed,none,-47.37257018670316,-207.47284856593538,109.9728485361575,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS14,fixed,none,208.593897444469,-64.35998305815744,482.8584676893974,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS15,fixed,none,846.671258175441,193.27347027296403,1545.8241485528167,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS16,fixed,none,11.394613595069192,-140.42026298786115,165.77804086004687,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS17,fixed,none,-133.2592013459489,-306.96281616760314,29.384451358259994,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS18,fixed,none,175.08770918244858,-35.510371742602366,433.9931922627626,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS19,fixed,none,-113.33273685327354,-899.9029870242327,673.8397809265417,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS20,fixed,none,35.972609984952015,-12.228841988711858,99.35610223891176,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS21,fixed,none,31.969394725573935,-72.01075662732069,132.19140607225737,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS22,fixed,none,0.8802924032797212,-155.05388010977094,152.67964977480113,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS23,fixed,none,113.28506859676781,-124.18932960530128,359.03795073560804,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,both,fixed,none,55.64284582037484,-148.54713417282412,277.63408625321836,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,drift_only,fixed,none,29.138283486823223,1.7579096951198476,55.51247057885899,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,learning_only,fixed,none,74.58925162252386,-204.03525241915438,359.9442270683698,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,neither,fixed,none,6.687616622219084,5.30777889119693,8.349454673518105,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,corner_control,performance_triggered,none,39.699580382119045,-39.37781589095841,124.47992202024557,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,discovery,performance_triggered,none,261.6359040804355,168.66539923117517,352.54884023739805,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,role,held_regime,performance_triggered,none,15.030029156353157,-92.93674187369069,130.12269767689696,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS00,performance_triggered,none,10.00317886654854,5.61539786886283,15.137322787622463,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS01,performance_triggered,none,905.5106478941069,388.10713152238964,1470.0865086195706,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS02,performance_triggered,none,234.53639321837883,139.28911567707755,327.7262043029813,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS03,performance_triggered,none,878.6825558012856,48.18926341804757,1736.110634268933,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS04,performance_triggered,none,422.78071549314524,-112.55555965697339,948.3551854313001,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS05,performance_triggered,none,-123.5683349567189,-282.63852141133606,5.040466704788303,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS06,performance_triggered,none,769.9065479781649,219.0558288569052,1349.9100213858271,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS07,performance_triggered,none,-44.72070597276465,-152.96569756674674,68.58800472112257,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS08,performance_triggered,none,97.49930791833407,-101.29469400129092,293.82928939412125,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS09,performance_triggered,none,8.053194000832253,4.119761087835421,11.84065354106501,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS10,performance_triggered,none,276.30330398517543,113.4255379499192,463.95486908423817,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS11,performance_triggered,none,-5.122745269956795,-213.3162507511527,226.05964509250563,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS12,performance_triggered,none,-308.05946533506744,-591.4330425471526,-46.46300108940762,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS13,performance_triggered,none,-47.37257018670316,-207.47284856593538,109.9728485361575,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS14,performance_triggered,none,208.593897444469,-64.35998305815744,482.8584676893974,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS15,performance_triggered,none,874.5256168272638,228.69653777620687,1558.6103937959253,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS16,performance_triggered,none,11.394613595069192,-140.42026298786115,165.77804086004687,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS17,performance_triggered,none,-133.2592013459489,-306.96281616760314,29.384451358259994,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS18,performance_triggered,none,175.08770918244858,-35.510371742602366,433.9931922627626,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS19,performance_triggered,none,-94.94097597566221,-888.0078538967545,706.8236667099399,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS20,performance_triggered,none,43.19280019826818,-6.779364232629943,107.66813690611119,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS21,performance_triggered,none,4.59992659660256,-93.04671184637807,103.53784097298329,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS22,performance_triggered,none,0.8802924032797212,-155.05388010977094,152.67964977480113,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS23,performance_triggered,none,113.28506859676781,-124.18932960530128,359.03795073560804,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,both,performance_triggered,none,55.64284582037484,-148.54713417282412,277.63408625321836,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,drift_only,performance_triggered,none,22.103553860294962,-10.330955238686897,51.85169383824272,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,learning_only,performance_triggered,none,74.58925162252386,-204.03525241915438,359.9442270683698,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,neither,performance_triggered,none,6.462670225282492,5.0334750708107405,8.144878026895796,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,corner_control,periodic,none,-338.7696218806574,-478.8626387770281,-157.22196216278573,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,discovery,periodic,none,-1200.144294716889,-1339.1533906561826,-1063.007501160993,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,role,held_regime,periodic,none,-1047.5612354286443,-1222.8777864784931,-865.1060361751627,29,464,30,480,[2],1,15,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS00,periodic,none,-6.719524417982131,-9.507772727185442,-4.519745460991793,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS01,periodic,none,-2351.92859022918,-3125.35648170891,-1588.7925986596629,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS02,periodic,none,-33.21704632217197,-130.42371591360384,57.572645012033995,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS03,periodic,none,-3515.2777024236066,-4428.293772226246,-2570.260142228045,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS04,periodic,none,-2462.0640195364363,-3038.549821612186,-1881.3299589375495,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS05,periodic,none,-516.9143241950934,-849.8982545074957,-174.5657413312878,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS06,periodic,none,-2187.9926902328716,-2860.8233859215898,-1494.4232047936125,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS07,periodic,none,198.83458847259053,29.737585850438784,385.8620427641625,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS08,periodic,none,-1589.260847852724,-1908.7058573212187,-1281.643787831093,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS09,periodic,none,-9.380378292743748,-12.051368267035661,-6.84344123240891,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS10,periodic,none,-995.3357553842999,-1294.4185413403397,-679.8399508884626,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS11,periodic,none,-458.93285708545125,-778.3941846427059,-121.05495498466041,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS12,periodic,none,-1034.4745488197516,-1449.1652054865024,-612.524163923263,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS13,periodic,none,-1220.7244135878489,-1661.9448849289747,-798.8074286267132,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS14,periodic,none,-748.4740308218006,-1145.9267886606453,-332.8604363793474,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS15,periodic,none,-2141.919269352036,-3046.274278375698,-1276.3659127461153,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS16,periodic,none,-1370.1482034539163,-1756.047111753585,-997.6575347602659,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS17,periodic,none,-1772.1186555826916,-2084.3306427887433,-1449.1671597806323,29,58,30,60,[2],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS18,periodic,none,-1840.7665039128767,-2194.8348525674373,-1472.0156809241735,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS19,periodic,none,-987.5460826852134,-1676.314646749429,-315.4949140060485,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS20,periodic,none,43.62047287818095,-3.7238473050186265,95.97784138143334,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS21,periodic,none,303.3452922351037,119.42578040996868,480.1533691375693,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS22,periodic,none,-1382.7844415651814,-1735.436528480016,-1030.096479860893,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS23,periodic,none,-1347.3980977564238,-1773.6417254540092,-942.6316398335355,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,both,periodic,none,-847.3300816177907,-1265.463642993267,-390.803688324883,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,drift_only,periodic,none,73.19395448611472,26.627256565555857,127.13512026895822,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,learning_only,periodic,none,-581.6402017824328,-939.0493262842696,-172.07521680472755,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,neither,periodic,none,0.6978413914791717,0.4997460467248484,0.9234351989035693,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,corner_control,supervised_daily,none,-2646.0982640985285,-2813.826398638597,-2455.345277251142,29,232,30,240,[5],1,7,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,role,discovery,supervised_daily,none,-4274.103540048304,-4429.463449715687,-4133.019797509901,28,896,30,960,"[1, 7]",2,62,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,role,held_regime,supervised_daily,none,-4170.696779216534,-4318.404974328362,-4021.958016236428,29,464,30,480,[0],1,15,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS00,supervised_daily,none,-7.29223155900944,-10.216025853728683,-5.007960455984055,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS01,supervised_daily,none,-7257.6752874036865,-7927.544716221705,-6584.519207189967,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS02,supervised_daily,none,-396.80961194966284,-523.664585633437,-274.9615756595876,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS03,supervised_daily,none,-8706.385927729063,-9599.792736866784,-7792.2211556321545,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS04,supervised_daily,none,-6224.333472888252,-6890.164289488205,-5609.951837308054,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS05,supervised_daily,none,-3489.0671937858087,-3945.1391300390073,-3064.974873713282,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS06,supervised_daily,none,-5245.357113022122,-6015.900594082453,-4498.281490295928,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS07,supervised_daily,none,-274.20424288015744,-421.065312502964,-150.77085652998798,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS08,supervised_daily,none,-6057.674175141791,-6268.4420136132985,-5819.806619875599,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS09,supervised_daily,none,-10.655590707631257,-13.172267588285603,-8.194181912472567,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS10,supervised_daily,none,-4579.519729496869,-4912.124838366116,-4237.194309230834,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS11,supervised_daily,none,-3612.948831745066,-4111.675745244344,-3132.8286292966636,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS12,supervised_daily,none,-4901.407542834947,-5411.119953023355,-4377.0534515285335,29,58,30,60,[1],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS13,supervised_daily,none,-6482.819985925243,-6916.559223436807,-6082.592114709968,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS14,supervised_daily,none,-4762.830101854002,-5269.644965023072,-4271.375235053751,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS15,supervised_daily,none,-6681.951949681232,-7504.363321500087,-5843.385983428295,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS16,supervised_daily,none,-4793.57466363984,-5118.563300021117,-4436.158416881252,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS17,supervised_daily,none,-6264.784031756688,-6611.23080515802,-5925.247081243214,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS18,supervised_daily,none,-5941.809421743019,-6397.588828154494,-5443.0047119715455,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS19,supervised_daily,none,-5633.323597065707,-6193.482669880648,-5027.665227567194,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS20,supervised_daily,none,-33.886558401971484,-90.4188569320991,10.678332388692894,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS21,supervised_daily,none,-269.97988823102145,-422.81399761162373,-135.33758877552748,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS22,supervised_daily,none,-4518.600045782935,-4789.988328160478,-4280.633581060883,29,58,30,60,[0],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS23,supervised_daily,none,-5939.029620456353,-6359.601473747143,-5513.000812513913,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,both,supervised_daily,none,-4896.073588345118,-5279.436477674101,-4496.367273594119,29,58,30,60,[5],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,drift_only,supervised_daily,none,15.007592045179136,-20.903476261298028,52.71420663140875,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,learning_only,supervised_daily,none,-5738.130108309704,-6195.976096592562,-5262.278115301496,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,neither,supervised_daily,none,-0.13859126747619233,-0.2619524810500096,-0.023983094652831032,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,corner_control,unsigned_drift_triggered,none,-146.81088823223556,-331.1528563078055,63.00235913714685,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,discovery,unsigned_drift_triggered,none,-575.4477141574426,-720.3557690939523,-430.78053994328246,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,role,held_regime,unsigned_drift_triggered,none,-507.85296170798796,-625.0458343972131,-393.9576749646902,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS00,unsigned_drift_triggered,none,0.2642298865048513,-0.9441180114082761,1.1586631679660022,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS01,unsigned_drift_triggered,none,-594.0955644518622,-1317.8628120203239,129.47293800844741,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS02,unsigned_drift_triggered,none,-202.75183628344197,-318.3813903762656,-90.50243258240357,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS03,unsigned_drift_triggered,none,-1247.2385713547603,-2314.1578120739337,-169.97308574527204,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS04,unsigned_drift_triggered,none,-1880.8055248340477,-2504.129141261054,-1239.5980601469382,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS05,unsigned_drift_triggered,none,-428.281318811068,-796.723151595621,-52.08601613801379,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS06,unsigned_drift_triggered,none,-1606.3829917489222,-2421.067260210512,-811.7206283230815,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS07,unsigned_drift_triggered,none,520.8865856958345,332.29332320850415,740.726073214056,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS08,unsigned_drift_triggered,none,-640.2264204682731,-1034.973175201638,-293.393856873067,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS09,unsigned_drift_triggered,none,-0.9200784867926032,-1.770835252533927,-0.1965037449585263,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS10,unsigned_drift_triggered,none,-330.0779200335663,-647.9986843794679,-4.207328116787469,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS11,unsigned_drift_triggered,none,-835.1689480264039,-1255.7257286187323,-412.8406381958918,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS12,unsigned_drift_triggered,none,-830.3388438772059,-1219.4899940067876,-468.5849576869124,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS13,unsigned_drift_triggered,none,-681.8731785529876,-1043.8882552028367,-290.4832851345626,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS14,unsigned_drift_triggered,none,-461.51424501476924,-935.9418494069383,10.34398209265968,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS15,unsigned_drift_triggered,none,-421.42723056389167,-1274.6484779009518,527.9837439492425,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS16,unsigned_drift_triggered,none,-832.9556084436039,-1099.8284373804092,-568.9720040045985,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS17,unsigned_drift_triggered,none,-837.6723185328285,-1116.0958862419752,-568.7425457264644,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS18,unsigned_drift_triggered,none,-528.5033446673525,-980.7848996158007,-73.59528504599635,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS19,unsigned_drift_triggered,none,-752.3726668484753,-1411.6870725346344,-72.45162607582054,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS20,unsigned_drift_triggered,none,31.979302823817445,-1.3425736722092405,67.68703802182483,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS21,unsigned_drift_triggered,none,370.76298505963337,204.17651150190167,554.7323156464905,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS22,unsigned_drift_triggered,none,-776.9901313361844,-1098.003615419416,-445.3374170399443,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS23,unsigned_drift_triggered,none,-737.0719117189132,-1124.5257295885165,-369.0546376289518,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,both,unsigned_drift_triggered,none,-445.06160761893887,-947.5479479153483,77.7015018297921,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,drift_only,unsigned_drift_triggered,none,18.709599871724002,0.5695336120968547,37.610630375044074,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,learning_only,unsigned_drift_triggered,none,-160.17302683815407,-677.2693583756328,387.3092254236787,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,neither,unsigned_drift_triggered,none,-0.7185183435732206,-0.8455042348746621,-0.5844839639714612,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,corner_control,unsupervised_alignment,none,4223.044133261901,3894.062253423072,4578.769701125029,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,role,discovery,unsupervised_alignment,none,2503.846806913522,2289.8610055430822,2720.846956486492,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,role,held_regime,unsupervised_alignment,none,2035.8437717561972,1855.551065743467,2236.0026999589954,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS00,unsupervised_alignment,none,7949.649489886025,7238.446043274011,8616.248922217139,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS01,unsupervised_alignment,none,1798.3639607042956,1020.9242210479738,2595.067923801155,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS02,unsupervised_alignment,none,6676.2375393435295,6261.051978710368,7096.285294543783,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS03,unsupervised_alignment,none,2727.309507646214,1894.1299649566265,3595.767303221225,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS04,unsupervised_alignment,none,1165.9334180028789,518.9679056545851,1765.1274156883674,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS05,unsupervised_alignment,none,214.5784391243508,-113.85276339570109,528.1287537701907,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+1.0,regime,LHS06,unsupervised_alignment,none,1747.3082477985727,1148.7989071501343,2386.115780508781,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS07,unsupervised_alignment,none,6989.8203718469695,6565.366981100383,7424.018118295324,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS08,unsupervised_alignment,none,-37.26706465815247,-246.90726829181082,171.69056320678408,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS09,unsupervised_alignment,none,8723.348249308176,8005.8294009585225,9392.956077438046,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS10,unsupervised_alignment,none,233.24684845215646,-58.28755693517989,558.9743616915579,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS11,unsupervised_alignment,none,-140.77735834077552,-455.9110937269436,184.75786464655457,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS12,unsupervised_alignment,none,-420.79792044108547,-829.9493804746247,3.731440877933596,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS13,unsupervised_alignment,none,71.64948704813736,-235.00419746299025,368.23410680405766,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS14,unsupervised_alignment,none,-182.78177031670202,-584.6864222707974,230.3873177202991,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS15,unsupervised_alignment,none,2227.8465063601557,1484.4827166214393,3026.09623612038,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS16,unsupervised_alignment,none,-54.852107918149464,-323.51512984791174,185.6745975831987,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS17,unsupervised_alignment,none,-361.6470484333861,-594.2101044901402,-139.4888431203335,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS18,unsupervised_alignment,none,173.351197785471,-145.54937357764018,537.8146849789259,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS19,unsupervised_alignment,none,1346.0152288508782,746.4437112457776,1989.9095038096052,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS20,unsupervised_alignment,none,8335.793741608173,7654.059034035685,9016.14886498194,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS21,unsupervised_alignment,none,6941.577599934008,6407.949259276131,7470.999736594268,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS22,unsupervised_alignment,none,-87.25952914076346,-303.0282596380096,133.77029457820967,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,LHS23,unsupervised_alignment,none,-6.228908636653736,-327.57636933154816,293.3595491875978,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,both,unsupervised_alignment,none,-13.281129945621434,-325.77734772757276,329.3578275320289,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,drift_only,unsupervised_alignment,none,8511.423547551933,7899.230331693224,9119.606760663577,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,learning_only,unsupervised_alignment,none,-152.20004263292017,-610.356950643471,313.50634420346097,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+1.0,regime,neither,unsupervised_alignment,none,8546.234158074212,7796.262520517923,9268.259441993057,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,corner_control,fixed,none,41.514077026874396,-38.63275029806082,128.19922839025466,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,discovery,fixed,none,259.91777500163187,168.03484429666963,352.2701677120152,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,role,held_regime,fixed,none,15.249330452775286,-94.34412389562091,130.5066855689957,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS00,fixed,none,12.304591835908973,7.885404143906202,17.358219284916597,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS01,fixed,none,939.4827779678266,421.4480292383056,1492.449978421008,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS02,fixed,none,230.49892182452564,131.52876331362873,325.8829467240684,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS03,fixed,none,859.0538116990388,-32.939026907882194,1784.3475032618167,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS04,fixed,none,493.9355590150259,-11.690064456024654,1001.788051107096,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS05,fixed,none,-123.5686849567189,-282.63887865271533,5.040117782374503,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS06,fixed,none,727.8350143166782,161.99288030956205,1325.5044223026566,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS07,fixed,none,-73.14410307436574,-178.02348204209457,40.83893838034397,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS08,fixed,none,97.49894347388963,-101.29506295962427,293.8289284080101,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS09,fixed,none,10.685801461647385,7.2486283841063,14.149277571856311,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS10,fixed,none,276.30294176295314,113.42517424158585,463.9545062647936,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS11,fixed,none,-5.123098603290135,-213.31660283448605,226.0592852869501,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS12,fixed,none,-308.0598242239564,-591.4334067832638,-46.46335833940763,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS13,fixed,none,-47.372920742258735,-207.47319967704652,109.97250353615752,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS14,fixed,none,208.5935463333578,-64.36033084982412,482.8581115366195,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS15,fixed,none,846.6708553976629,193.2730685368529,1545.82374238615,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS16,fixed,none,11.394251928402536,-140.42062637675002,165.7776763183802,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS17,fixed,none,-133.2595613459489,-306.96317397315875,29.384094372148887,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS18,fixed,none,175.0873469602264,-35.510734964824586,433.99283169331824,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS19,fixed,none,-113.33312407549583,-899.9033864131217,673.8393963432084,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS20,fixed,none,35.972123873840914,-12.229329141489632,99.35561664168954,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS21,fixed,none,31.968966392240596,-72.01119261343179,132.190980488924,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS22,fixed,none,0.8799262921685871,-155.05424962365987,152.6792865248011,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS23,fixed,none,113.28471359676777,-124.18968667474569,359.0375984022747,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,both,fixed,none,55.64249248704149,-148.54749193671304,277.6337302809961,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,drift_only,fixed,none,29.137799597934343,1.7574257228976249,55.511986203858974,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,learning_only,fixed,none,74.5888938447461,-204.03560925248772,359.94386611003637,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,neither,fixed,none,6.687122177774641,5.3072816828635965,8.348961367962552,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,corner_control,performance_triggered,none,39.69919760434127,-39.37820057845842,124.4795293570511,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,discovery,performance_triggered,none,261.6355459626194,168.66504409468092,352.5484767271609,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,role,held_regime,performance_triggered,none,15.02967415635316,-92.93709055424627,130.1223372619664,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS00,performance_triggered,none,10.002860533215204,5.615109049418384,15.136993607066909,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS01,performance_triggered,none,905.5102773385514,388.10675006405626,1470.08613938346,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS02,performance_triggered,none,234.53603821837885,139.2887842187442,327.7258801640924,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS03,performance_triggered,none,878.6821641346188,48.18888019582534,1736.1102376161557,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS04,performance_triggered,none,422.7803527153673,-112.55589633752888,948.3548234451889,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS05,performance_triggered,none,-123.5686849567189,-282.63887865271533,5.040117782374503,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS06,performance_triggered,none,769.9061735337203,219.05546506523854,1349.9096410663828,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS07,performance_triggered,none,-44.72103875054242,-152.96604395563563,68.58768192945588,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS08,performance_triggered,none,97.49894347388963,-101.29506295962427,293.8289284080101,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS09,performance_triggered,none,8.052869556387805,4.119427018390978,11.840302610509458,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS10,performance_triggered,none,276.30294176295314,113.42517424158585,463.9545062647936,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS11,performance_triggered,none,-5.123098603290135,-213.31660283448605,226.0592852869501,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS12,performance_triggered,none,-308.0598242239564,-591.4334067832638,-46.46335833940763,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS13,performance_triggered,none,-47.372920742258735,-207.47319967704652,109.97250353615752,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS14,performance_triggered,none,208.5935463333578,-64.36033084982412,482.8581115366195,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS15,performance_triggered,none,874.5252207161523,228.69613684565132,1558.609997004258,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS16,performance_triggered,none,11.394251928402536,-140.42062637675002,165.7776763183802,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS17,performance_triggered,none,-133.2595613459489,-306.96317397315875,29.384094372148887,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS18,performance_triggered,none,175.0873469602264,-35.510734964824586,433.99283169331824,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS19,performance_triggered,none,-94.94136153121781,-888.0082493411991,706.8232828904955,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS20,performance_triggered,none,43.19249408715708,-6.779672274296609,107.66786090611119,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS21,performance_triggered,none,4.59958326326923,-93.04703862415585,103.5374952507611,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS22,performance_triggered,none,0.8799262921685871,-155.05424962365987,152.6792865248011,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS23,performance_triggered,none,113.28471359676777,-124.18968667474569,359.0375984022747,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,both,performance_triggered,none,55.64249248704149,-148.54749193671304,277.6337302809961,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,drift_only,performance_triggered,none,22.103194971406076,-10.331276613686898,51.851341213242726,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,learning_only,performance_triggered,none,74.5888938447461,-204.03560925248772,359.94386611003637,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,neither,performance_triggered,none,6.462209114171382,5.0330088485885165,8.14441959634024,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,corner_control,periodic,none,-338.7695442417686,-478.86256002355583,-157.22188675306347,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,discovery,periodic,none,-1200.1441894726358,-1339.1532847734597,-1063.0073947251094,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,role,held_regime,periodic,none,-1047.561123575196,-1222.87767780572,-865.1059271898897,29,464,30,480,[2],1,15,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS00,periodic,none,-6.719514417982131,-9.507763407740997,-4.519732752658461,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS01,periodic,none,-2351.9284824514016,-3125.356365070022,-1588.7924793957739,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS02,periodic,none,-33.21699132217198,-130.42365759415938,57.5726938731451,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS03,periodic,none,-3515.277612423607,-4428.29368367069,-2570.2600530891573,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS04,periodic,none,-2462.063895647547,-3038.5496965982975,-1881.3298366181048,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS05,periodic,none,-516.9141741950933,-849.8981033005995,-174.56559375944872,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS06,periodic,none,-2187.992573010649,-2860.823275727145,-1494.4230858213898,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS07,periodic,none,198.83465736147937,29.73765701710544,385.8620951113848,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS08,periodic,none,-1589.2607122971685,-1908.7057193767741,-1281.6436548866484,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS09,periodic,none,-9.38037273718819,-12.051364905924551,-6.843436801853356,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS10,periodic,none,-995.3356176065223,-1294.4184024236727,-679.8398148329069,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS11,periodic,none,-458.93271041878455,-778.3940428510394,-121.05480662354935,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS12,periodic,none,-1034.4744077086407,-1449.1650702503907,-612.5240266454853,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS13,periodic,none,-1220.7242641434043,-1661.9447334289746,-798.8072747794911,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS14,periodic,none,-748.4738819329117,-1145.9266424523119,-332.8602825043474,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS15,periodic,none,-2141.9191721298134,-3046.2741871673647,-1276.3658210100043,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS16,periodic,none,-1370.1480651205827,-1756.0469739619189,-997.6574006491549,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS17,periodic,none,-1772.1185165022325,-2084.330510590468,-1449.1670190766097,29,58,30,60,[2],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS18,periodic,none,-1840.766366135099,-2194.8347142896587,-1472.0155463269514,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS19,periodic,none,-987.5459699074357,-1676.3145306938732,-315.49480168660403,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS20,periodic,none,43.62048676706983,-3.723835596685294,95.9778531869889,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS21,periodic,none,303.34536390177044,119.42584620163537,480.15344199868036,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS22,periodic,none,-1382.7843076762927,-1735.4363833272382,-1030.096343208115,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS23,periodic,none,-1347.3979527564236,-1773.6415836762314,-942.6315008752019,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,both,periodic,none,-847.329934951124,-1265.4634929654894,-390.80354224154974,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,drift_only,periodic,none,73.19397059722584,26.62726892666696,127.13513907451373,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,learning_only,periodic,none,-581.6400595602105,-939.0491840342695,-172.07508067972753,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,neither,periodic,none,0.6978469470347275,0.49974889394707067,0.9234391572369025,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,corner_control,supervised_daily,none,-2646.0973530353103,-2813.8254861206374,-2455.344369140509,29,232,30,240,[5],1,7,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,role,discovery,supervised_daily,none,-4274.102601171815,-4429.462508761444,-4133.018858836165,28,896,30,960,"[1, 7]",2,62,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,role,held_regime,supervised_daily,none,-4170.6958344607865,-4318.404028579441,-4021.95707099397,29,464,30,480,[0],1,15,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS00,supervised_daily,none,-7.291388225676107,-10.215185853728682,-5.0071199420951675,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS01,supervised_daily,none,-7257.674346292576,-7927.54376605504,-6584.518277092746,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS02,supervised_daily,none,-396.8087236163295,-523.6636900223259,-274.96068729847644,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS03,supervised_daily,none,-8706.38500439573,-9599.791811714007,-7792.22024043771,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS04,supervised_daily,none,-6224.3325156660285,-6890.163332752095,-5609.950884960831,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS05,supervised_daily,none,-3489.0662104524754,-3945.1381574959037,-3064.9738941730516,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS06,supervised_daily,none,-5245.356162466565,-6015.899645415786,-4498.280545837595,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS07,supervised_daily,none,-274.20334065793514,-421.0644144196306,-150.76995279387685,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS08,supervised_daily,none,-6057.673206252902,-6268.441046404965,-5819.805658292265,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS09,supervised_daily,none,-10.654751818742364,-13.171429810507826,-8.193341912472569,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS10,supervised_daily,none,-4579.518758385759,-4912.123870602225,-4237.193339216945,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS11,supervised_daily,none,-3612.9478517450657,-4111.674759813788,-3132.8276464772184,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS12,supervised_daily,none,-4901.4065675475895,-5411.118978698641,-4377.052478381981,29,58,30,60,[1],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS13,supervised_daily,none,-6482.819003147466,-6916.558242825697,-6082.591130890523,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS14,supervised_daily,none,-4762.829119631779,-5269.643985523072,-4271.37425767875,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS15,supervised_daily,none,-6681.951019125676,-7504.362390333421,-5843.3850610532945,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS16,supervised_daily,none,-4793.573691973173,-5118.562326312783,-4436.157452103475,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS17,supervised_daily,none,-6264.783058423354,-6611.2298389219095,-5925.246109534882,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS18,supervised_daily,none,-5941.808450631907,-6397.5878525850485,-5443.003743777102,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS19,supervised_daily,none,-5633.322650954597,-6193.481715769537,-5027.664276775528,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS20,supervised_daily,none,-33.885711179749265,-90.41801084876575,10.679180152581782,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS21,supervised_daily,none,-269.97898323102146,-422.81308727829025,-135.33667894219408,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS22,supervised_daily,none,-4518.599078541556,-4789.987355301283,-4280.632612655711,29,58,30,60,[0],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS23,supervised_daily,none,-5939.02864212302,-6359.600488830476,-5512.999836930579,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,both,supervised_daily,none,-4896.072609034773,-5279.435500030422,-4496.366294901591,29,58,30,60,[5],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,drift_only,supervised_daily,none,15.008441489623586,-20.902625858520256,52.71505547863096,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,learning_only,supervised_daily,none,-5738.1291327541485,-6195.975118773117,-5262.2771461209395,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,neither,supervised_daily,none,-0.13775237858730344,-0.261114675494454,-0.023146316875053256,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,corner_control,unsigned_drift_triggered,none,-146.8108105933467,-331.15277864461115,63.00243387673017,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,discovery,unsigned_drift_triggered,none,-575.4476089131898,-720.355660130231,-430.78043287072495,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,role,held_regime,unsigned_drift_triggered,none,-507.85285004132135,-625.0457236107546,-393.95756040913466,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS00,unsigned_drift_triggered,none,0.2642398865048514,-0.9441097475193869,1.1586753624104467,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS01,unsigned_drift_triggered,none,-594.0954566740843,-1317.862702464768,129.47304386955852,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS02,unsigned_drift_triggered,none,-202.75178128344197,-318.3813320984878,-90.50238355462578,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS03,unsigned_drift_triggered,none,-1247.2384813547603,-2314.1577083517113,-169.9730038841609,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS04,unsigned_drift_triggered,none,-1880.8054009451587,-2504.1290171916103,-1239.5979406330491,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS05,unsigned_drift_triggered,none,-428.281168811068,-796.7230002737818,-52.08586498858849,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS06,unsigned_drift_triggered,none,-1606.3828745266997,-2421.0671384605125,-811.720513156415,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS07,unsigned_drift_triggered,none,520.8866545847234,332.29338991683755,740.7261385335003,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS08,unsigned_drift_triggered,none,-640.2262849127176,-1034.973046062749,-293.3937233869559,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS09,unsigned_drift_triggered,none,-0.9200729312370476,-1.7708329886450382,-0.19649542551408186,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS10,unsigned_drift_triggered,none,-330.0777822557885,-647.9985504905791,-4.207192936231904,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS11,unsigned_drift_triggered,none,-835.1688013597374,-1255.7255805909547,-412.8404862236696,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS12,unsigned_drift_triggered,none,-830.3387027660949,-1219.4898593817875,-468.58482140913463,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS13,unsigned_drift_triggered,none,-681.8730291085433,-1043.8881048278367,-290.4831308706737,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS14,unsigned_drift_triggered,none,-461.51409612588037,-935.941698948605,10.344128300992994,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS15,unsigned_drift_triggered,none,-421.4271333416695,-1274.6483800120627,527.9838385325758,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS16,unsigned_drift_triggered,none,-832.9554701102704,-1099.8282947415205,-568.9718630045983,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS17,unsigned_drift_triggered,none,-837.6721785328283,-1116.0957427558637,-568.7424061709089,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS18,unsigned_drift_triggered,none,-528.5032068895748,-980.7847588935784,-73.59514775432967,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS19,unsigned_drift_triggered,none,-752.3725540706976,-1411.6869453540792,-72.45152149248722,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS20,unsigned_drift_triggered,none,31.979316712706336,-1.3425619777647944,67.68705732738037,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS21,unsigned_drift_triggered,none,370.7630567263001,204.17658787690172,554.7323824381573,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS22,unsigned_drift_triggered,none,-776.9899974472954,-1098.0034852388605,-445.337273456611,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS23,unsigned_drift_triggered,none,-737.0717667189131,-1124.52558679685,-369.05448829561846,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,both,unsigned_drift_triggered,none,-445.0614609522723,-947.5478028181261,77.70164671868093,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,drift_only,unsigned_drift_triggered,none,18.709615982835114,0.5695449454301889,37.61064813893296,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,learning_only,unsigned_drift_triggered,none,-160.17288461593188,-677.2692172784107,387.3093582847897,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,neither,unsigned_drift_triggered,none,-0.7185127880176648,-0.845499248763551,-0.584473005638128,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,corner_control,unsupervised_alignment,none,4223.04471090079,3894.062830638349,4578.770280409752,30,240,30,240,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,role,discovery,unsupervised_alignment,none,2503.8474121577747,2289.86161182541,2720.847559722842,29,928,30,960,[7],1,31,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,role,held_regime,unsupervised_alignment,none,2035.844383422864,1855.5516750368697,2236.0033111239263,30,480,30,480,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS00,unsupervised_alignment,none,7949.649999886026,7238.446557121232,8616.249433800473,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS01,unsupervised_alignment,none,1798.364568482073,1020.9248301035293,2595.0685347456,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS02,unsupervised_alignment,none,6676.238094343526,6261.052526432589,7096.285848391008,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS03,unsupervised_alignment,none,2727.310097646214,1894.1305622482926,3595.7678871240037,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS04,unsupervised_alignment,none,1165.9340418917677,518.968535043474,1765.1280303689232,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS05,unsupervised_alignment,none,214.57908912435082,-113.85211682960914,528.1294050058228,29,58,30,60,[7],1,1,conditional on complete finite planned cells,2000,20261209,exploratory simulation
+2.0,regime,LHS06,unsupervised_alignment,none,1747.3088650207949,1148.799523316801,2386.1164000921144,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS07,unsupervised_alignment,none,6989.820940735861,6565.367551905938,7424.018685142549,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS08,unsupervised_alignment,none,-37.26642910259692,-246.90662520847752,171.6911955123396,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS09,unsupervised_alignment,none,8723.348754863731,8005.829902666856,9392.956580771383,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS10,unsupervised_alignment,none,233.24748622993422,-58.28691926851325,558.9749973721133,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS11,unsupervised_alignment,none,-140.77671167410887,-455.9104412547214,184.7585140632212,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS12,unsupervised_alignment,none,-420.7972793299743,-829.9487383218469,3.732082433489113,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS13,unsupervised_alignment,none,71.65013649258181,-235.00354472687917,368.23475292905766,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS14,unsupervised_alignment,none,-182.78112142781313,-584.6857745485751,230.38796915085464,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS15,unsupervised_alignment,none,2227.8471035823777,1484.483309301995,3026.096826328713,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS16,unsupervised_alignment,none,-54.85146958481611,-323.51449329235624,185.67522994430982,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS17,unsupervised_alignment,none,-361.64640843338617,-594.2094678095847,-139.4882002731113,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS18,unsupervised_alignment,none,173.35183556324876,-145.5487318137513,537.8153214928147,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS19,unsupervised_alignment,none,1346.0158416286556,746.444332537444,1989.9101095179383,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS20,unsupervised_alignment,none,8335.794255497061,7654.059544132904,9016.149376718053,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS21,unsupervised_alignment,none,6941.578171600676,6407.949821081685,7471.00031169149,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS22,unsupervised_alignment,none,-87.25889525187456,-303.0276235546764,133.77093441154298,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,LHS23,unsupervised_alignment,none,-6.228263636653768,-327.5757248037704,293.3601966737089,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,both,unsupervised_alignment,none,-13.280483278954787,-325.7767004775728,329.3584735598068,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,drift_only,unsupervised_alignment,none,8511.424063663047,7899.230846096003,9119.607277871914,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,learning_only,unsupervised_alignment,none,-152.19940041069796,-610.3563029768042,313.50698838401655,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation
+2.0,regime,neither,unsupervised_alignment,none,8546.234663629768,7796.263022281812,9268.259948631949,30,60,30,60,[],0,0,complete planned seed clusters,2000,20261209,exploratory simulation

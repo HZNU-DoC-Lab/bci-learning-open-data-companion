@@ -1,0 +1,27 @@
+﻿period,contrast,method,people,observation_unit,observations,scale,estimate,lo95,hi95,interval_method,people_positive,people_negative,people_tied
+gains,first_to_last,participant mean,62,person contrast,62,pp,11.623655913978496,6.655913978494624,16.430376344086017,participant percentile bootstrap 2000,44,18,0
+gains,first_to_second,participant mean,62,person contrast,62,pp,7.380674027567294,3.4554052103629935,11.365860215053763,participant percentile bootstrap 2000,42,17,3
+gains,second_to_last_all_including_structural_zero,participant mean,62,person contrast,62,pp,4.2429818864112,-0.32744822111568134,8.948545861297537,participant percentile bootstrap 2000,33,26,3
+gains,second_to_last_followed,participant mean,61,person contrast,61,pp,4.3125389665163025,-0.025004584296035567,9.00562768181318,participant percentile bootstrap 2000,33,26,2
+gains,first_to_last_followed,participant mean,61,person contrast,61,pp,12.273224043715846,7.704644808743169,17.049726775956284,participant percentile bootstrap 2000,44,17,0
+gains,first_to_second_followed,participant mean,61,person contrast,61,pp,7.960685077199546,4.0131459273114025,11.709755381963543,participant percentile bootstrap 2000,42,16,3
+all,return_open_minus_prior_open,participant mean,62,transitions,515,pp,2.151990035054551,1.4659448973965101,2.8275120376934884,participant percentile bootstrap 2000,49,12,1
+all,return_open_minus_prior_close,participant mean,62,transitions,515,pp,-4.0787102682263985,-6.366553920989405,-1.7734931958722293,participant percentile bootstrap 2000,22,40,0
+all,gap_slope,participant mean,61,transitions,514,pp/visit,0.12768310924048623,-0.6085185875144893,0.8411223055177972,participant percentile bootstrap 2000,35,26,0
+all,next_open_slope,participant mean,61,transitions,514,pp/visit,0.5622974475433491,-0.0542329369173631,1.2124201504324452,participant percentile bootstrap 2000,32,29,0
+all,prior_close_slope,participant mean,61,transitions,514,pp/visit,0.43461433830286267,-0.316000256574027,1.2271614144052667,participant percentile bootstrap 2000,31,30,0
+all,open_all_slope,participant mean,61,visits,575,pp/visit,1.2725355245847048,0.7309843503491044,1.8550128719186085,participant percentile bootstrap 2000,40,20,1
+all,close_all_slope,participant mean,61,visits,575,pp/visit,0.660833929276552,-0.031066610984643975,1.3969396382306216,participant percentile bootstrap 2000,37,24,0
+training,return_open_minus_prior_open,participant mean,61,transitions,453,pp,0.8304288683387042,0.14145839171453917,1.5257457469291478,participant percentile bootstrap 2000,33,26,2
+training,return_open_minus_prior_close,participant mean,61,transitions,453,pp,-4.417370160198028,-6.49741955069824,-2.4450457708654434,participant percentile bootstrap 2000,18,43,0
+training,gap_slope,participant mean,61,transitions,453,pp/visit,1.781373226045357,0.25864114824155815,3.81107383054104,participant percentile bootstrap 2000,40,21,0
+training,next_open_slope,participant mean,61,transitions,453,pp/visit,0.8517609439740587,-0.09359831311675558,1.8506619177725723,participant percentile bootstrap 2000,36,25,0
+training,prior_close_slope,participant mean,61,transitions,453,pp/visit,-0.9296122820712986,-2.3592061115114396,0.2920698097439894,participant percentile bootstrap 2000,26,35,0
+training,open_all_slope,participant mean,61,visits,514,pp/visit,0.5622974475433491,-0.0542329369173631,1.2124201504324452,participant percentile bootstrap 2000,32,29,0
+training,close_all_slope,participant mean,61,visits,514,pp/visit,-0.027363347035478155,-0.8325412918138329,0.7861914667754831,participant percentile bootstrap 2000,29,32,0
+training,next_open,random intercept and slope,61,transitions,453,pp/visit,0.7576573659238316,0.019834040558597388,1.4954806912890657,REML Wald statsmodels,,,
+training,prior_close,random intercept and slope,61,transitions,453,pp/visit,0.026280896968575645,-0.7242163191773643,0.7767781131145155,REML Wald statsmodels,,,
+training,gap,random intercept and slope,61,transitions,453,pp/visit,0.7233492840139711,-0.003476932987312553,1.4501755010152548,REML Wald statsmodels,,,
+training,open_all,random intercept and slope,61,visits,514,pp/visit,0.7037951217250834,0.06351925142423909,1.3440709920259277,REML Wald statsmodels,,,
+training,close_all,random intercept and slope,61,visits,514,pp/visit,0.28743676532262086,-0.390290683247125,0.9651642138923667,REML Wald statsmodels,,,
+training,gap_intercept_only,random intercept,61,transitions,453,pp/visit,0.7296435980551719,0.005059249102059016,1.4542279470082846,REML Wald statsmodels,,,
