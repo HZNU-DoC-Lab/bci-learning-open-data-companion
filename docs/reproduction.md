@@ -87,7 +87,7 @@ Follow [input preparation](screening.md) to create `../aligned` first. The last 
 
 ## Table S5
 
-The [v0.1.0 source archive](../DOWNLOADS.md) includes both the exploratory analysis and its independent result check. Install the core requirements above and supply the same 598 session files. Run separately from `human` with an unused output directory outside the checkout.
+The [v0.1.1 source archive](../DOWNLOADS.md) includes both the exploratory analysis and its independent result check. Install the core requirements above and supply the same 598 session files. Run separately from `human` with an unused output directory outside the checkout.
 
 ```sh
 python -m bci_learning exploratory --raw ../sessions --out ../exploratory-results
@@ -124,3 +124,25 @@ python -m bci_learning.simulation.audit --simulation ../simulation-results --out
 ```
 
 This rebuilds policy effects, paired contrasts, denominators and available daily endpoints from the two existing ledgers without training. Supply each planned key exactly once, including recorded divergences. An older ledger without any daily endpoints is flagged and skipped for that output. Missing keys, duplicate rows, fixture trajectories or partial day fields are errors. See the [actual checks](validation.md) and [analysis map](results-map.md).
+
+<a id="replay-sensitivity"></a>
+
+## Figure 2 trial sampling sensitivity (Supplementary Note S1.1)
+
+Run `python -B scripts/check_sampling.py` from the repository or the Source Data folder using Python 3.11 or later. The repository’s `python -B run.py statistics` includes the same [check](../scripts/check_sampling.py).
+
+[by_seed.csv](../data/aggregates/sampling/by_seed.csv) has one row per additional seed (20261208–20261257). For each draw we averaged visits within each of 58 people, then gave each person equal weight. The columns first, recent and same give balanced accuracy (%) with the initial, most recent prior and same-day classifiers. Subtracting each earlier accuracy from same gives gain_first and gain_recent in percentage points. The [reference table](../data/aggregates/sampling/results.csv) records the original estimates and intervals, the additional-draw means and their participant intervals, sample standard deviations, ranges and positive counts.
+
+The check recalculates 100 gains and five summaries per metric (absolute tolerance 1e-10). Original estimates and participant intervals are recorded values. To compare a full replay, match the 50 additional seeds by number and omit its original seed 20261207. Recomputing intervals and individual sign changes requires participant records.
+
+From the repository root with core dependencies installed, use the same authorised v1 recordings (598 sessions) and a new output directory. This command runs offline classification only.
+
+```sh
+python -B run.py prepare --out ../replay-code
+cd ../replay-code
+python -B -m bci_learning.eeg.sensitivity ../sessions ../replay-results
+```
+
+Optionally pass --checksums with a trusted name,size,sha256 receipt. The 30-trial minimum per target applies to the entire visit. Both targets must occur in each split. The participant-specific minimum per class stays fixed separately for fit and test. Five of 58 participants had only 2–5 test trials per class. Every draw resamples both splits, reselects the penalty by run and refits. All models share the same test trials at each visit.
+
+by_seed.csv starts with the Figure 2 seed 20261207. summary.csv averages only seeds 20261208–20261257, first across visits and draws within each person, then equally across people. Percentile intervals use 2,000 participant bootstrap samples (seed 20261209). budgets.csv counts people by per-class budget. Accuracies are percentages and gains are percentage points. Across 418 matched test visits, both group gains were positive in all 50 draws. Same-day gains over initial and most recent prior calibration averaged 4.60 [3.13, 5.99] and 2.53 [1.63, 3.39], respectively. Individual differences took both signs across draws for 49 and 53 people. This exploratory check varies sampling under fixed budgets. It does not test new eligibility rules or online benefit.

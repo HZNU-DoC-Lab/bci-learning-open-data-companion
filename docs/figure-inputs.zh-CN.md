@@ -16,7 +16,7 @@
 
 ## 图 2
 
-相同试次的离线回放
+相同试次的离线回放。图中估计沿用原始种子，补充说明 S1.1 另用[新增 50 轮抽样表](../data/aggregates/sampling/by_seed.csv)做[敏感性复核](reproduction.zh-CN.md#replay-sensitivity)。
 
 | 面板 | 分析与筛选 | 源数据 | 绘图入口 |
 | --- | --- | --- | --- |

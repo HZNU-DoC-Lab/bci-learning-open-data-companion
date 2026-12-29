@@ -16,7 +16,7 @@ Practice and attendance
 
 ## Figure 2
 
-Offline replay of matched trials
+Offline replay of matched trials. Supplementary Note S1.1 uses [50 additional draws](../data/aggregates/sampling/by_seed.csv) for a [separate sensitivity check](reproduction.md#replay-sensitivity). The plotted estimates use the original seed.
 
 | Panel | Analysis and selection | Source data | Plot function |
 | --- | --- | --- | --- |

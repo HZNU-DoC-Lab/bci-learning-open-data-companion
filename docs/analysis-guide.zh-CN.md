@@ -29,7 +29,7 @@
 
 ### 环境与命令
 
-下载 [v0.1.0 源码包](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/archive/refs/tags/v0.1.0.zip)并完整解压。在仓库根目录用 Python 3.11 执行以下两条命令，只需标准库。
+下载 [v0.1.1 源码包](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/archive/refs/tags/v0.1.1.zip)并完整解压。在仓库根目录用 Python 3.11 执行以下两条命令，只需标准库。
 
 ```sh
 python verify.py

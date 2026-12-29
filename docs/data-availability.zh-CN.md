@@ -8,6 +8,8 @@
 
 六幅图用到七份[汇总源表](../data/aggregates/figures)。第八份 [key-estimates.csv](../data/aggregates/figures/key-estimates.csv) 记录 11 项供比较的估计。[面板索引](../data/panels/Panel_index.csv)将 23 个数值面板和两张示意图对应到输入文件。[下载说明](../DOWNLOADS.md)列出图源与分析代码的不同用途。模拟自行生成输入。
 
+[图 2 抽样表](../data/aggregates/sampling)由 HZNU-DoC-Lab 根据 James Stieger 的 [Figshare v1 数据](https://doi.org/10.6084/m9.figshare.13123148.v1)计算（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，[DOI 登记](https://api.datacite.org/dois/10.6084/m9.figshare.13123148.v1)）。我们重抽试次、重新拟合分类器，先在每位参与者内平均，再按人等权汇总。使用时请引用数据集和 [Stieger 等（2020）](https://doi.org/10.1093/cercor/bhaa234)。表中不含脑电信号或个人得分。
+
 ## 图 1–3、S1a–b、S3 和表 S1、S5 所用记录
 
 阅读 [Stieger 等人的数据论文](https://doi.org/10.1038/s41597-021-00883-1)，按发布方条款取得 [Figshare 第 1 版](https://doi.org/10.6084/m9.figshare.13123148.v1)，按发布方元数据核对下载文件。将 62 人的 598 份 MATLAB 会话文件各解压一次，存于仓库外，保留原文件名 `S<number>_Session_<number>.mat`。

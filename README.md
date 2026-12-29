@@ -1,7 +1,7 @@
 # BCI Learning Open Data
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat)](#getting-started)
-[![Release](https://img.shields.io/badge/release-v0.1.0-286090?style=flat)](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/tag/v0.1.0)
+[![Release](https://img.shields.io/badge/release-v0.1.1-286090?style=flat)](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/tag/v0.1.1)
 [![Code license](https://img.shields.io/badge/code-MIT-22863a?style=flat)](LICENSE)
 [![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-007C83?style=flat)](data/LICENSE.md)
 [![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/bci-learning-open-data-companion?style=flat)](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion)
@@ -31,7 +31,7 @@ We followed 62 participants across 577 visits. We compared performance within pa
 | Question | Comparison | Findings and scope |
 | --- | --- | --- |
 | What carried over between visits? | First and last visits and successive visits within people. | Across 577 visits, 44 of 62 people improved from their first visit to their last. The mean within-person gain was 11.62 percentage points (95% interval 6.66 to 16.43). Excluding the transition from baseline gave return differences of +0.83 and −4.42 points. Whether the gap from the previous close narrowed with practice remained uncertain (adjusted *P* = 0.070, [Fig. S3](figures/supplementary/FigS3.png)). |
-| How much did calibration help? | Replay identical trials with same-day and earlier calibrations. | Across 418 matched test visits from 58 people, same-day calibration raised balanced accuracy by 5.51 points over initial calibration and 3.94 over the most recent prior calibration. [Figure 2](figures/main/Fig2.png) isolates the decoder comparison on recorded trials. The effect on live control remains unknown. |
+| How much did calibration help? | Replay identical trials with same-day and earlier calibrations. | Across 418 matched test visits from 58 people, same-day calibration raised balanced accuracy by 5.51 points over initial calibration and 3.94 over the most recent prior calibration. [Figure 2](figures/main/Fig2.png) isolates the decoder comparison on recorded trials. The effect on live control remains unknown. [Across 50 additional draws](docs/reproduction.md#replay-sensitivity), the mean gains were 4.60 and 2.53 points. |
 | Could we predict later performance? | Compare behavioural history, signal quality and neural drift in the development sample. | For 27 of 42 development participants (165 transitions), history and signal quality reduced Brier loss by 10.62% relative to the training mean. Adding drift direction to a model that already used drift magnitude increased loss by 0.94% ([Fig. 3](figures/main/Fig3.png)). Lower loss means a better forecast. |
 | Which update policy worked best? | Compare update schedules for matrix and GRU learners. | Selective updating earned more net reward than periodic updating for the matrix learner and less for the gated recurrent unit (GRU) learner. Daily supervised calibration outperformed selective updating in both. All 16,800 matrix trajectories and 11,752 of 11,760 GRU trajectories produced finite values. The other 8 GRU trajectories produced non-finite values. Comparisons use complete paired seeds within each model. The two reward scales differ. See [Figure S2](figures/supplementary/FigS2.png). |
 
@@ -52,7 +52,7 @@ python run.py statistics
 
 ### Expected output
 
-The commands check the file manifest and report results for 25 figure panels and 11 estimates. Each run prints its directory under `outputs/`.
+The commands check the file manifest and report results for 25 figure panels and 11 estimates. For Figure 2, we also recalculate both calibration gains from [50 additional draws](data/aggregates/sampling/by_seed.csv) and compare them with the [reported estimates](data/aggregates/sampling/results.csv). Each run prints its directory under `outputs/`.
 
 ### Redraw the manuscript figures
 
@@ -110,11 +110,11 @@ To run all three steps together, use `python run.py reproduce`. See the [command
 
 We provide estimates and panel tables for all six figures and [simulation summaries](data/aggregates/simulation). The statistics command recomputes 10 of 12 policy contrasts from regime means. For two contrasts with different seed sets across regimes, it checks the reported paired results. To repeat the EEG analyses, obtain the [original recordings](https://doi.org/10.6084/m9.figshare.13123148.v1) from Figshare. The public files exclude participant records, fitted weights and individual forecasts for the reserved group.
 
-[Download Source Data](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/download/v0.1.0/BCI-Source-Data.zip) · [Data sources and terms](docs/data-availability.md) · [All downloads](DOWNLOADS.md)
+[Download Source Data](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/download/v0.1.1/BCI-Source-Data.zip) · [Data sources and terms](docs/data-availability.md) · [All downloads](DOWNLOADS.md)
 
 ## Citation
 
-For the software, cite HZNU-DoC-Lab, [v0.1.0](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/tag/v0.1.0), using [CITATION.cff](CITATION.cff). When using the EEG recordings, also cite [Stieger et al.](https://doi.org/10.1038/s41597-021-00883-1) and the [dataset](https://doi.org/10.6084/m9.figshare.13123148.v1). Cite the manuscript version you consulted.
+For the software, cite HZNU-DoC-Lab, [v0.1.1](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/tag/v0.1.1), using [CITATION.cff](CITATION.cff). When using the EEG recordings, also cite [Stieger et al.](https://doi.org/10.1038/s41597-021-00883-1) and the [dataset](https://doi.org/10.6084/m9.figshare.13123148.v1). Cite the manuscript version you consulted.
 
 First release · 2026-12-27 UTC
 

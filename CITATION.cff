@@ -8,8 +8,8 @@ title: "BCI Learning Open Data"
 type: software
 authors:
   - name: "HZNU-DoC-Lab"
-version: "0.1.0"
-date-released: 2026-12-27
+version: "0.1.1"
+date-released: 2026-12-29
 license: MIT
 keywords:
   - motor imagery
@@ -17,4 +17,4 @@ keywords:
   - adaptive learning
   - EEG
 repository-code: "https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion"
-url: "https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/tree/v0.1.0"
+url: "https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/tree/v0.1.1"

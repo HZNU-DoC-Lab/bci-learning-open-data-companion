@@ -149,3 +149,9 @@ data/simulation/matrix-trajectories.csv,data/aggregates/simulation/matrix-trajec
 replay_bci.py,scripts/replay_bci.py,statistics
 Visit-results.csv,data/aggregates/Visit-results.csv,statistics
 check_visits.py,src/check_visits.py,statistics
+bci_learning/eeg/sensitivity.py,src/bci_learning/eeg/sensitivity.py,statistics
+tests/test_replay_sampling.py,tests/test_replay_sampling.py,
+data/aggregates/sampling/by_seed.csv,data/aggregates/sampling/by_seed.csv,statistics
+data/aggregates/sampling/results.csv,data/aggregates/sampling/results.csv,statistics
+scripts/check_sampling.py,scripts/check_sampling.py,statistics
+tests/test_sampling_table.py,tests/test_sampling_table.py,

@@ -8,6 +8,8 @@
 
 Seven [source tables](../data/aggregates/figures) contain aggregate values for the six figures. An eighth file, [key-estimates.csv](../data/aggregates/figures/key-estimates.csv), records 11 estimates for comparison. The [panel index](../data/panels/Panel_index.csv) links 23 numerical panels and two illustrations to their inputs. The [download guide](../DOWNLOADS.md) distinguishes these files from the analysis code. Simulations generate their own inputs.
 
+The [Figure 2 sampling tables](../data/aggregates/sampling) report group means derived by HZNU-DoC-Lab from James Stieger’s [Figshare v1 dataset](https://doi.org/10.6084/m9.figshare.13123148.v1) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [DOI metadata](https://api.datacite.org/dois/10.6084/m9.figshare.13123148.v1)). We resampled recorded trials, refitted the classifiers and averaged within each person before averaging across people. Cite [Stieger et al. (2020)](https://doi.org/10.1093/cercor/bhaa234) and the dataset. The tables contain no EEG signals or individual scores.
+
 ## Recordings for Figs. 1–3, S1a–b and S3 and Tables S1 and S5
 
 Read the [Stieger et al. data paper](https://doi.org/10.1038/s41597-021-00883-1) and obtain [Figshare version 1](https://doi.org/10.6084/m9.figshare.13123148.v1) under the provider's terms. Verify the download against the provider's metadata. Extract the 598 MATLAB session files for 62 participants once, outside the repository. Keep the original `S<number>_Session_<number>.mat` filenames.

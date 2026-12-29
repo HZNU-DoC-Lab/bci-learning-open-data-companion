@@ -85,7 +85,7 @@ python -m bci_learning screening --input ../aligned --out ../screening-results -
 
 ## Table S5
 
-[v0.1.0 源码包](../DOWNLOADS.md)包含探索性预测和独立核对两步。按上文安装核心依赖，使用同一批 598 份会话文件。单独运行以下命令，将结果写到仓库外一个尚不存在的目录。
+[v0.1.1 源码包](../DOWNLOADS.md)包含探索性预测和独立核对两步。按上文安装核心依赖，使用同一批 598 份会话文件。单独运行以下命令，将结果写到仓库外一个尚不存在的目录。
 
 ```sh
 python -m bci_learning exploratory --raw ../sessions --out ../exploratory-results
@@ -120,3 +120,25 @@ python -m bci_learning.simulation.audit --simulation ../simulation-results --out
 ```
 
 从已有两份轨迹账本重建策略效应、配对表、分母及可用的逐日端点无需训练。每个计划键必须恰好出现一次，原始发散也要保留。旧账本若完全没有逐日端点，程序跳过该项并记录状态。缺行、重复、测试轨迹或端点字段不全均会报错。请对照[实测范围](validation.zh-CN.md)和[图表索引](results-map.zh-CN.md)。
+
+<a id="replay-sensitivity"></a>
+
+## 图 2 试次抽样敏感性（补充说明 S1.1）
+
+在仓库根目录或源数据包根目录用 Python 3.11 及以上版本运行 `python -B scripts/check_sampling.py`。仓库的 `python -B run.py statistics` 也调用同一[复核脚本](../scripts/check_sampling.py)。
+
+[逐轮表](../data/aggregates/sampling/by_seed.csv)只收录新增 50 轮（种子 20261208–20261257）。每轮先对每人的访视取平均，再对 58 人等权平均。first、recent、same 依次表示首次、最近一次既往和当日分类器的平衡准确率（%）。same 分别减去前两者，得到 gain_first 和 gain_recent（百分点）。[汇总表](../data/aggregates/sampling/results.csv)记录原估计和区间、新增轮次均值及按人重抽的区间、轮间样本标准差、范围和正值轮数。
+
+脚本复算 100 项差值及每个指标的 5 项汇总统计，绝对容差为 1e-10。原始估计和参与者区间沿用存档值。与完整复跑对照时按种子匹配，排除原始种子 20261207。复算区间和个体差值变号人数需要参与者记录。
+
+在仓库根目录安装核心依赖后，用依法取得的同一套 v1 数据（598 个会话）和新的输出路径运行。只执行离线分类。
+
+```sh
+python -B run.py prepare --out ../replay-code
+cd ../replay-code
+python -B -m bci_learning.eeg.sensitivity ../sessions ../replay-results
+```
+
+可用 --checksums 提供独立的 name,size,sha256 清单。保留主图的整场每类至少 30 次、训练和评价分别有两类以及逐人等量抽样规则。每次重新抽取两部分试次，按 run 重新选择正则化参数并拟合。同次评价的所有模型共享测试试次。5/58 人每类测试仅 2–5 次。
+
+by_seed.csv 首行是主图种子 20261207，其余为 20261208–20261257。summary.csv 的均值和区间仅使用新增 50 轮，先在每人内平均访视和轮次，再等权平均 58 人，按人自助重抽 2,000 次（种子 20261209）。budgets.csv 按每类试次数统计人数。准确率为百分比，差值为百分点。418 次配对评价中，同日相对初始和最近旧模型的群体优势在每轮都为正，均值分别为 4.60 [3.13, 5.99] 和 2.53 [1.63, 3.39]。分别有 49 和 53 人的差值跨轮次出现正负两个方向。此检查只改变抽样，不检验新的纳入条件或在线效果。

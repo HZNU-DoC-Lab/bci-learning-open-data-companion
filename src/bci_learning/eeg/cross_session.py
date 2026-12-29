@@ -42,7 +42,10 @@ def budget_sample(data, budget, seed):
     return x[indices], y[indices], run[indices]
 
 
-def calculate(sessions, person, dates):
+ORIGINAL_SEED = 20261207
+
+
+def calculate(sessions, person, dates, *, seed=ORIGINAL_SEED):
     valid = {}
     excluded = []
     for session, (x, y, runs) in sorted(sessions.items()):
@@ -61,9 +64,17 @@ def calculate(sessions, person, dates):
                 "reason": "no independently calibrated/evaluated session",
             },
         )
+    # Diagnose small class counts without changing the published inclusion rule.
+    counts = {
+        s: {
+            part: {label: int((v[part][1] == label).sum()) for label in sorted(CLASSES)}
+            for part in ("fit", "evaluation")
+        }
+        for s, v in valid.items()
+    }
     budget = {
-        kind: min(int((v[kind][1] == c).sum()) for v in valid.values() for c in CLASSES)
-        for kind in ["fit", "evaluation"]
+        part: min(min(row[part].values()) for row in counts.values())
+        for part in ("fit", "evaluation")
     }
     samples = {}
     models = {}
@@ -73,12 +84,12 @@ def calculate(sessions, person, dates):
         a = budget_sample(
             v["fit"],
             budget["fit"],
-            np.random.SeedSequence([20261207, digits, session, 0]),
+            np.random.SeedSequence([seed, digits, session, 0]),
         )
         b = budget_sample(
             v["evaluation"],
             budget["evaluation"],
-            np.random.SeedSequence([20261207, digits, session, 1]),
+            np.random.SeedSequence([seed, digits, session, 1]),
         )
         if set(a[2]) & set(b[2]):
             raise ValueError("Cross-session diagonal reused training runs")
@@ -142,6 +153,8 @@ def calculate(sessions, person, dates):
             "eligible_sessions": len(models),
             "excluded": excluded,
             "equal_budget_per_class": budget,
+            "available_per_class": counts,
+            "sampling_seed": seed,
             "budget_scope": "minimum eligible source-QC class counts; retrospective standardized offline matrix; no future outcomes in fitted models",
             "same_day_calibration_evaluation_runs_disjoint": True,
         },

@@ -29,7 +29,7 @@ Run the original commands below in the directory created by `python run.py prepa
 
 ### Environment and commands
 
-Download and extract the [v0.1.0 source archive](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/archive/refs/tags/v0.1.0.zip). In the repository root, run these two commands with Python 3.11. Both use only the standard library.
+Download and extract the [v0.1.1 source archive](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/archive/refs/tags/v0.1.1.zip). In the repository root, run these two commands with Python 3.11. Both use only the standard library.
 
 ```sh
 python verify.py

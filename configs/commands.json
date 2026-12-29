@@ -46,6 +46,13 @@
         "-B",
         "check_visits.py"
       ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "scripts/check_sampling.py"
+      ]
     }
   ],
   "figures": [

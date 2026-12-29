@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .cross_session import calculate
+from .cross_session import ORIGINAL_SEED, calculate
 
 # Only six zero-based block positions per line. No identifiers, dates or data.
 ORDER_SHA256 = "f848313313cd645639fcb6335d6a37f2800d59c0e92e3fd6751d706b6b06e6c0"
@@ -45,6 +45,10 @@ def replay_data(data, order):
 
 
 def cells_for(person, records, orders=None):
+    return replay_draw(person, records, orders)[0]
+
+
+def replay_draw(person, records, orders=None, *, seed=ORIGINAL_SEED):
     """Use the original retrospective budget, then require forward calendar pairs.
 
     Discovery fitted the offline matrix over all source sessions. The later
@@ -60,9 +64,9 @@ def cells_for(person, records, orders=None):
             sessions[s] = (
                 arrays if orders is None else replay_data(arrays, orders[person, s])
             )
-    cells, _, _ = calculate(sessions, person, dates)
+    cells, _, audit = calculate(sessions, person, dates, seed=seed)
     for c in cells:
         c["verified_calendar_forward"] &= (
             dates[str(c["test_session"])] > dates[str(c["train_session"])]
         )
-    return cells
+    return cells, audit

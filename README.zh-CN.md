@@ -1,7 +1,7 @@
 # BCI Learning Open Data｜BCI 学习与自适应解码
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat)](#快速上手)
-[![Release](https://img.shields.io/badge/release-v0.1.0-286090?style=flat)](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/tag/v0.1.0)
+[![Release](https://img.shields.io/badge/release-v0.1.1-286090?style=flat)](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/tag/v0.1.1)
 [![Code license](https://img.shields.io/badge/code-MIT-22863a?style=flat)](LICENSE)
 [![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-007C83?style=flat)](data/LICENSE.md)
 [![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/bci-learning-open-data-companion?style=flat)](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion)
@@ -31,7 +31,7 @@
 | 研究问题 | 比较方法 | 主要发现与适用范围 |
 | --- | --- | --- |
 | 哪些进步延续到了下次访视？ | 比较同一人的首末访视和相邻访视。 | 62 人共完成 577 次纳入分析的训练。44 人末次命中率高于首次，全组平均提高 11.62 个百分点（95% 区间 6.66 至 16.43）。排除从基线到下次训练的那次过渡后，回访时相对上次开头和结尾的差值分别为 +0.83 和 −4.42 个百分点。练习能否缩小相对上次结尾的差距仍不确定（校正后 *P* = 0.070，[图 S3](figures/supplementary/FigS3.png)）。 |
-| 校准改善了多少？ | 以当日和既往校准参数回放相同试次。 | 在 58 人的 418 次配对测试中，当日校准的平衡准确率比首次校准高 5.51 个百分点，比最近一次既往校准高 3.94 个百分点。[图 2](figures/main/Fig2.png) 比较的是相同记录上的离线解码，在线控制能否同样获益仍待验证。 |
+| 校准改善了多少？ | 以当日和既往校准参数回放相同试次。 | 在 58 人的 418 次配对测试中，当日校准的平衡准确率比首次校准高 5.51 个百分点，比最近一次既往校准高 3.94 个百分点。[图 2](figures/main/Fig2.png) 比较的是相同记录上的离线解码，在线控制能否同样获益仍待验证。 [50 轮重抽样](docs/reproduction.zh-CN.md#replay-sensitivity)的平均优势分别为 4.60 和 2.53 个百分点。 |
 | 能否预测下一次表现？ | 在开发样本中比较行为历史、信号质量和脑电变化。 | 开发组 42 人中，27 人贡献了 165 次可用于主分析的相邻访视。相对于训练集均值，加入既往表现和信号质量后，Brier 损失降低 10.62%。在已有漂移幅度的基础上加入漂移方向，损失反而增加 0.94%（[图 3](figures/main/Fig3.png)）。损失越低，预测越准。 |
 | 哪种更新策略表现最好？ | 比较矩阵学习者和 GRU 学习者的更新策略。 | 与定期更新相比，选择性更新使矩阵学习者获得更高的净回报，却使门控循环单元（GRU）学习者的净回报降低。每日监督校准在两类学习者中都优于选择性更新。矩阵模拟的 16,800 条轨迹均得到有限值。GRU 模拟的 11,760 条轨迹中，11,752 条得到有限值，8 条出现非有限值。策略比较在各模型内使用配对完整的随机种子，两种模型的回报尺度不同。见[图 S2](figures/supplementary/FigS2.png)。 |
 
@@ -52,7 +52,7 @@ python run.py statistics
 
 ### 预期输出
 
-命令核对文件清单并报告25 个图表面板和 11 项估计。每次运行都会打印在 `outputs/` 下创建的独立目录。
+命令核对文件清单并报告 25 个图表面板和 11 项估计。图 2 另从[新增 50 轮抽样表](data/aggregates/sampling/by_seed.csv)复算两项校准增益，并与[汇总结果](data/aggregates/sampling/results.csv)核对。每次运行都会打印在 `outputs/` 下创建的独立目录。
 
 ### 重绘论文图表
 
@@ -110,11 +110,11 @@ python run.py figures
 
 我们提供六幅图的汇总估计、面板数据和[模拟汇总表](data/aggregates/simulation)。统计入口从分组均值复算 12 项策略差异中的 10 项。另两项的有效种子集合不同，仅核对原配对结果。重新分析脑电信号需从 Figshare 获取[原始记录](https://doi.org/10.6084/m9.figshare.13123148.v1)。公开文件不含参与者记录、拟合权重和保留组逐人预测结果。
 
-[下载源数据](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/download/v0.1.0/BCI-Source-Data.zip) · [数据来源与条款](docs/data-availability.zh-CN.md) · [全部下载](DOWNLOADS.md)
+[下载源数据](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/download/v0.1.1/BCI-Source-Data.zip) · [数据来源与条款](docs/data-availability.zh-CN.md) · [全部下载](DOWNLOADS.md)
 
 ## 引用
 
-引用软件时，请按 [CITATION.cff](CITATION.cff) 引用 HZNU-DoC-Lab 发布的 [v0.1.0](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/tag/v0.1.0)。使用脑电记录时，请同时引用 [Stieger 等的数据论文](https://doi.org/10.1038/s41597-021-00883-1)和[原始数据集](https://doi.org/10.6084/m9.figshare.13123148.v1)。引用论文时请注明所用版本。
+引用软件时，请按 [CITATION.cff](CITATION.cff) 引用 HZNU-DoC-Lab 发布的 [v0.1.1](https://github.com/HZNU-DoC-Lab/bci-learning-open-data-companion/releases/tag/v0.1.1)。使用脑电记录时，请同时引用 [Stieger 等的数据论文](https://doi.org/10.1038/s41597-021-00883-1)和[原始数据集](https://doi.org/10.6084/m9.figshare.13123148.v1)。引用论文时请注明所用版本。
 
 首次发布 · 2026-12-27 UTC
 
